@@ -374,6 +374,8 @@ async fn cache_hit_on_second_request() {
         request_body_size: 0,
         response_body_size: first_image.len(),
         upstream_attempts: 1,
+        upstream: None,
+        from_cache: false,
         error: None,
     };
     client.send_request_complete(cid1, &event).await.unwrap();
@@ -874,6 +876,8 @@ async fn request_complete_cleanup() {
         request_body_size: 0,
         response_body_size: 1000,
         upstream_attempts: 1,
+        upstream: None,
+        from_cache: false,
         error: None,
     };
     client.send_request_complete(cid, &event).await.unwrap();
