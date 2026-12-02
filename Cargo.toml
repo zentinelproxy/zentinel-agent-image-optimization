@@ -1,6 +1,6 @@
 [package]
 name = "zentinel-agent-image-optimization"
-version = "0.3.0"
+version = "0.3.1"
 edition = "2021"
 authors = ["Zentinel Contributors"]
 license = "MIT OR Apache-2.0"
@@ -19,7 +19,7 @@ path = "src/lib.rs"
 
 [dependencies]
 # Zentinel Protocol
-zentinel-agent-protocol = { path = "../zentinel/crates/agent-protocol" }
+zentinel-agent-protocol = "0.6.69"
 
 # Async runtime
 tokio = { version = "1", features = ["rt-multi-thread", "net", "sync", "time", "macros", "fs"] }
